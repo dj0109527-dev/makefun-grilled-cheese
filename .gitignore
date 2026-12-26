@@ -1,0 +1,7 @@
+# Local competition kit and handoff files
+/kit/
+/REPORT.md
+/transcripts*.tar.gz
+
+# Local program output
+/out/
